@@ -1,0 +1,171 @@
+.design-form-subject {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 16px;
+
+  .top_info-field {
+    display: flex;
+    flex: 0 0 50%;
+    align-items: center;
+    line-height: 22px;
+    box-sizing: border-box;
+    padding-bottom: 2px;
+
+    label {
+      display: inline-block;
+      width: 84px;
+      margin-right: 8px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: #545861;
+    }
+
+    .om-skeleton {
+      display: table;
+      -webkit-box-flex: 1;
+      -ms-flex: 1;
+      flex: 1;
+      width: calc(100% - 84px);
+      padding-right: 32px;
+      -webkit-box-sizing: border-box;
+      box-sizing: border-box;
+
+      .om-skeleton-content {
+        display: table-cell;
+        width: 100%;
+        vertical-align: top;
+
+        .om-skeleton-paragraph {
+          padding: 0;
+          margin-bottom: 0;
+
+          li {
+            width: 100%;
+            /*height: 12px;*/
+            /*background: #f2f3f5;*/
+            border-radius: 6px;
+            list-style: none;
+          }
+        }
+      }
+
+    }
+  }
+}
+
+.lc-simulator-device-mobile {
+  .design-form-subject {
+    flex-direction: column;
+  }
+
+  .top_info-field {
+    flex: 1;
+  }
+
+  .s-mobile-banner-container {
+    width: 100%;
+    padding-bottom: 10px;
+
+    .el-mobile-banner {
+      border: #0b7ff3 1px dashed;
+    }
+  }
+
+  .s-mobile-menu-layout-wrap {
+    width: 100%;
+    padding-bottom: 10px;
+
+    .mobile-menu-container {
+      border: #0b7ff3 1px dashed;
+      min-height: 40px;
+
+      .menu-header {
+        font-size: 14px;
+        font-weight: bold;
+        padding-left: 10px;
+        height: 30px;
+        line-height: 30px;
+      }
+
+      .menu-content-list {
+        padding: 10px;
+        display: grid;
+        grid-auto-flow: row;
+        column-gap: 10px;
+        row-gap: 20px;
+      }
+
+      .col-4 {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+      }
+
+      .col-3 {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .col-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .col-1 {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 40px;
+
+        .mobile-menu-item {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+
+      .col-2,
+      .col-3,
+      .col-4 {
+        .drawing-item {
+          height: 100%;
+        }
+
+        .mobile-menu-item {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          text-align: center;
+
+          i {
+            font-size: 21px;
+            line-height: 30px;
+          }
+
+          .name {
+            flex: 1;
+            height: 24px;
+            line-height: 24px;
+            padding-top: 5px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+          }
+        }
+      }
+    }
+  }
+
+  .s-mobile-addons-button {
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    z-index: 10000;
+
+    .el-button {
+      i {
+        font-size: 30px;
+      }
+    }
+  }
+}

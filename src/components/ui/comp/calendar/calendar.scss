@@ -1,0 +1,203 @@
+.layout-item-schedule {
+  .w-g-section {
+    -webkit-box-shadow: 0 0 2px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 2px rgb(0 0 0 / 20%);
+    background: #FFF;
+    border-radius: 2px;
+  }
+
+  .w-mini-calendar {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    padding-bottom: 15px;
+  }
+
+  .w-g-calendar {
+    padding: 0;
+
+    .calendar-content {
+      position: relative;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+
+      .week-header {
+        position: relative;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 15px;
+        text-align: center;
+        color: #999;
+
+        li {
+          width: 14%;
+          height: 20px;
+          line-height: 20px;
+        }
+      }
+
+      .days-col {
+        position: relative;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0 15px;
+        text-align: center;
+
+        li {
+          width: 14%;
+          height: 20px;
+          line-height: 20px;
+
+          .day {
+            display: block;
+            width: 31px;
+            height: 20px;
+            line-height: 18px;
+            margin: 0 auto;
+            border-radius: 40px;
+            text-align: center;
+            border: 1px solid #fff;
+          }
+
+          .current {
+            span {
+              color: #fff;
+              font-weight: 700;
+              background: #3487E2;
+              border: 1px solid #3487E2;
+            }
+          }
+
+          &.current-month-day {
+            color: #2a304d;
+
+            &.today {
+              span {
+                color: #333;
+                font-weight: 700;
+                background-color: #eee;
+                border: 1px solid #eee;
+              }
+            }
+          }
+        }
+      }
+
+      .panel-wrapper {
+        display: block;
+        width: 100%;
+        margin: 0 0 15px;
+        text-align: center;
+        color: #999;
+
+        li {
+          position: relative;
+          cursor: pointer;
+        }
+      }
+
+      .week-panel {
+      }
+
+      .month-panel {
+      }
+
+      .fn-clear {
+        display: block;
+      }
+    }
+
+    .calendar-header {
+      height: 56px;
+      line-height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      padding: 0 20px;
+      overflow: hidden;
+
+      .calendar-header-title {
+        float: left;
+        color: #333;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+
+        a {
+          color: #2a304d;
+          font-size: 16px;
+          font-weight: 700;
+        }
+      }
+
+      .shortcuts {
+        float: left;
+        margin-right: 15px;
+      }
+
+      .add-new {
+        /*color: #3487E2;*/
+        color: #fff;
+        position: relative;
+
+        i {
+          font-size: 20px;
+        }
+      }
+
+      .calendar-title {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        text-align: center;
+        overflow: hidden;
+        padding: 0 20px;
+
+        .btn-next,
+        .btn-prev {
+          width: 40px;
+          color: #9EC1F4;
+
+          i {
+            font-size: 20px;
+          }
+        }
+
+        .caption {
+          min-width: 140px;
+          color: #3487e2;
+          font-weight: 700;
+          font-size: 14px;
+          cursor: pointer;
+        }
+      }
+    }
+
+    .calendar-bottom {
+      text-align: center;
+
+      .more-options {
+        color: #ccc;
+        font-size: 12px;
+        cursor: pointer;
+
+        &.collapse {
+          i {
+            -webkit-transform: rotate(180deg);
+            -moz-transform: rotate(180deg);
+            -ms-transform: rotate(180deg);
+            -o-transform: rotate(180deg);
+            transform: rotate(180deg);
+          }
+        }
+      }
+    }
+  }
+}

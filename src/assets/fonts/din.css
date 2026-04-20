@@ -1,0 +1,12 @@
+@font-face {  
+  font-family: 'din';  
+  src: url('D-DIN.ttf');   
+  font-weight: normal;  
+  font-style: normal;  
+}
+@font-face {  
+  font-family: 'din-bold';  
+  src: url('D-DIN-Bold.ttf');   
+  font-weight: normal;  
+  font-style: normal;  
+}

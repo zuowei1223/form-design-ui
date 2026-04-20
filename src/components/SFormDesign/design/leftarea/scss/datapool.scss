@@ -1,0 +1,192 @@
+.engine-datapool {
+  box-sizing: border-box;
+  display: flex;
+  height: 100%;
+  overflow: auto;
+  background: var(--color-pane-background, #ffffff);
+
+  *, *:after {
+    box-sizing: inherit;
+  }
+
+  .engine-datapool-view-group {
+    padding-top: 44px;
+    width: 300px;
+    user-select: initial;
+    -webkit-user-select: initial;
+    display: inline-block;
+    vertical-align: top;
+    height: 100%;
+    overflow: auto;
+    border-right: 1px solid var(--color-line-normal, rgba(31, 56, 88, 0.1));
+
+    .engine-datapool-view-group-title {
+      line-height: 44px;
+      width: 300px;
+      top: 0px;
+      text-align: left;
+      padding: 0 12px;
+      position: absolute;
+      background: var(--color-block-background-light, rgba(31, 56, 88, 0.04));
+
+      .engine-datapool-view-group-title-help {
+        float: right;
+        font-size: 12px;
+      }
+    }
+
+    .engine-datapool-view-operation-group {
+      margin-top: 8px;
+      padding: 0 12px;
+
+      .engine-datapool-view-search-group {
+        margin-top: 10px;
+        display: flex;
+
+        .ve-select-control {
+          flex: 1;
+          margin-right: 10px;
+        }
+      }
+
+      .engine-datapool-view-button-group {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+      }
+    }
+
+    .engine-datapool-view-group-list {
+      overflow-y: auto;
+      margin-top: 10px;
+    }
+  }
+
+  .engine-datapool-list-item {
+    margin-bottom: 6px;
+    border-radius: 2px;
+    padding: 0 12px;
+    position: relative;
+
+    &.engine-datapool-list-item-unfold {
+      .engine-datapool-list-item-title-icon-arrow {
+        transform: rotate(90deg);
+      }
+
+      .engine-datapool-list-item-content {
+        display: block;
+      }
+    }
+
+    .engine-datapool-list-item-title {
+      line-height: 28px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--color-line-normal, rgba(31, 56, 88, 0.1));
+      border-radius: 3px;
+      padding: 0 4px;
+      box-sizing: border-box;
+      position: relative;
+      transition: border 0.3s ease;
+      display: flex;
+      align-items: center;
+
+      &:hover {
+        border-color: #006cff;
+      }
+
+      &.engine-datapool-list-item-title-editing {
+        background: var(--color-block-background-dark, rgba(31, 56, 88, 0.1));
+      }
+
+      .engine-datapool-list-item-title-protocal {
+        padding: 0 4px;
+        border-radius: 5px;
+        text-align: center;
+
+        &.URI {
+          color: #FABD0E;
+        }
+
+        &.VALUE {
+          color: #66BC5C;
+        }
+
+        &.REMOTE {
+          color: #33A4FF;
+        }
+      }
+
+      .engine-datapool-list-item-title-icon-drag {
+        cursor: ns-resize;
+      }
+
+      .engine-datapool-list-item-title-icon {
+        width: 16px;
+        height: 16px;
+        opacity: 0.7;
+      }
+
+      .engine-datapool-list-item-title-name {
+        max-width: calc(100% - 145px);
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        word-wrap: normal;
+      }
+
+      .engine-datapool-list-item-title-right-icons {
+        position: absolute;
+        right: 5px;
+        display: flex;
+        align-items: center;
+        height: 24px;
+
+        &.hide {
+          display: none;
+        }
+      }
+
+      .engine-datapool-list-item-title-icon-edit {
+        margin-right: 4px;
+      }
+
+      .engine-datapool-list-item-title-icon-copy {
+        margin-right: 4px;
+      }
+    }
+
+    .engine-datapool-list-item-content {
+      display: none;
+      padding: 10px 0 10px 16px;
+
+      .engine-datapool-desc-item {
+        margin-bottom: 10px;
+        display: flex;
+        align-items: baseline;
+        word-wrap: break-word;
+        word-break: break-all;
+        line-height: 18px;
+        font-size: 12px;
+
+        .engine-datapool-desc-item-label {
+          padding-right: 4px;
+          opacity: 0.6;
+          flex-shrink: 0;
+          flex-grow: 0;
+        }
+
+        .engine-datapool-desc-item {
+          margin-bottom: 10px;
+          display: flex;
+          align-items: baseline;
+          word-wrap: break-word;
+          word-break: break-all;
+          line-height: 18px;
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

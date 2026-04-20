@@ -1,0 +1,76 @@
+{
+  "name": "design-platform-ui",
+  "version": "0.1.0",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "brace": "^0.11.1",
+    "codemirror": "^5.65.17",
+    "dropzone": "^5.9.2",
+    "echarts": "^5.3.2",
+    "element-ui": "^2.15.14",
+    "font-awesome": "^4.7.0",
+    "js-base64": "^3.7.8",
+    "js-beautify": "^1.15.4",
+    "js-cookie": "^2.2.1",
+    "jsonlint": "^1.6.3",
+    "moment": "^2.29.1",
+    "monaco-editor": "^0.24.0",
+    "normalize.css": "^7.0.0",
+    "qrcode-generator": "^2.0.4",
+    "sortablejs": "^1.13.0",
+    "sql-formatter": "^7.0.2",
+    "tdesign-vue": "^1.10.4-naruto",
+    "video.js": "^8.23.7",
+    "vue": "^2.7.16",
+    "vue-codemirror": "^4.0.6",
+    "vue-router": "^3.5.3",
+    "vue-video-player": "^6.0.0",
+    "vuedraggable": "^2.24.3",
+    "vuex": "^3.6.2",
+    "xlsx": "^0.14.5"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "^4.5.12",
+    "@vue/cli-plugin-eslint": "^4.5.12",
+    "@vue/cli-service": "^4.5.12",
+    "autoprefixer": "^9.8.6",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.8.0",
+    "eslint-plugin-vue": "^6.2.2",
+    "less": "^3.0.4",
+    "less-loader": "^4.1.0",
+    "monaco-editor-webpack-plugin": "^3.1.0",
+    "sass": "1.49.9",
+    "sass-loader": "^8.0.2",
+    "svg-sprite-loader": "^4.3.0",
+    "vue-template-compiler": "^2.7.16"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "parser": "babel-eslint"
+    },
+    "rules": {}
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=8.9",
+    "npm": ">= 3.0.0"
+  }
+}

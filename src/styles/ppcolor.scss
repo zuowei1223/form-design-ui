@@ -1,0 +1,251 @@
+.pp-alarmlight {
+  font-size: 12px;
+  border-radius: 50px;
+  border: 1px solid;
+  background: #fff;
+  text-align: center;
+  padding: 1px 10px;
+  font-weight: 400;
+  height: 22px;
+  line-height: 18px;
+  display: inline-flex
+}
+
+.pp-alarmlight-danger {
+  color: #ff4d4f;
+  border-color: #ffb2a6;
+  background: transparent
+}
+
+.pp-alarmlight-successdanger {
+  color: #ff4d4f;
+  border-color: #52c41a;
+  background: #52c41a
+}
+
+.pp-color {
+  position: relative
+}
+
+.pp-color:hover .pp-color-card-active {
+  position: absolute;
+  left: -3px;
+  top: -3px;
+  border: 2px solid #1677ff;
+  z-index: 10;
+  width: 26px;
+  height: 26px;
+  cursor: pointer;
+  border-radius: 6px
+}
+
+.pp-card-sm {
+  padding: 2px 5px
+}
+
+.color0,.tag-light4 {
+  color: #000000e0;
+  border-color: #aaa;
+  background: rgba(170,170,170,.25);
+  background: rgba(0,0,0,0)!important
+}
+
+.color1 {
+  color: #000000e0;
+  border-color: #4e83fd;
+  background: rgba(78,131,253,.25)
+}
+
+.color2,.tag-light3 {
+  color: #000000e0;
+  border-color: #16c0ff;
+  background: rgba(22,192,255,.25)
+}
+
+.color3,.tag-light2 {
+  color: #000000e0;
+  border-color: #00d6b9;
+  background: rgba(0,214,185,.25)
+}
+
+.color4,.tag-light0 {
+  color: #000000e0;
+  border-color: #35c724;
+  background: rgba(53,199,36,.25)
+}
+
+.color5,.tag-light1 {
+  color: #000000e0;
+  border-color: #b3d600;
+  background: rgba(179,214,0,.25)
+}
+
+.color6 {
+  color: #000000e0;
+  border-color: #ffcb45;
+  background: rgba(255,203,69,.25)
+}
+
+.color7 {
+  color: #000000e0;
+  border-color: #f80;
+  background: rgba(255,136,0,.25)
+}
+
+.color8 {
+  color: #000000e0;
+  border-color: #f54b45;
+  background: rgba(245,75,69,.25)
+}
+
+.color9 {
+  color: #000000e0;
+  border-color: #f14ba9;
+  background: rgba(241,75,169,.25)
+}
+
+.color10 {
+  color: #000000e0;
+  border-color: #7f3bf5;
+  background: rgba(127,59,245,.25)
+}
+
+.color11 {
+  color: #000000e0;
+  border-color: #90959d;
+  background: rgba(144,149,157,.88);
+  background: rgba(0,0,0,.15)!important
+}
+
+.color12 {
+  color: #000000e0;
+  border-color: #4e83fd;
+  background: rgba(78,131,253,.88)
+}
+
+.color13 {
+  color: #000000e0;
+  border-color: #16c0ff;
+  background: rgba(22,192,255,.88)
+}
+
+.color14 {
+  color: #000000e0;
+  border-color: #00d6b9;
+  background: rgba(0,214,185,.88)
+}
+
+.color15 {
+  color: #000000e0;
+  border-color: #35c724;
+  background: rgba(53,199,36,.88)
+}
+
+.color16 {
+  color: #000000e0;
+  border-color: #b3d600;
+  background: rgba(179,214,0,.88)
+}
+
+.color17 {
+  color: #000000e0;
+  border-color: #ffcb45;
+  background: rgba(255,203,69,.88)
+}
+
+.color18 {
+  color: #000000e0;
+  border-color: #f80;
+  background: rgba(255,136,0,.88)
+}
+
+.color19 {
+  color: #000000e0;
+  border-color: #f54b45;
+  background: rgba(245,75,69,.88)
+}
+
+.color20 {
+  color: #000000e0;
+  border-color: #f14ba9;
+  background: rgba(241,75,169,.88)
+}
+
+.color21 {
+  color: #000000e0;
+  border-color: #7f3bf5;
+  background: rgba(127,59,245,.88)
+}
+
+.color22 {
+  color: #fff;
+  border-color: #90959d;
+  background: rgba(144,149,157,.88);
+  background: rgba(0,0,0,.35)!important
+}
+
+.color23 {
+  color: #fff;
+  border-color: #1f51c5;
+  background: rgba(31,81,197,.88)
+}
+
+.color24 {
+  color: #fff;
+  border-color: #0d92c4;
+  background: rgba(13,146,196,.88)
+}
+
+.color25 {
+  color: #fff;
+  border-color: #028b78;
+  background: rgba(2,139,120,.88)
+}
+
+.color26 {
+  color: #fff;
+  border-color: #1e7914;
+  background: rgba(30,121,20,.88)
+}
+
+.color27 {
+  color: #fff;
+  border-color: #677800;
+  background: rgba(103,120,0,.88)
+}
+
+.color28 {
+  color: #fff;
+  border-color: #dc9b03;
+  background: rgba(220,155,3,.88)
+}
+
+.color29 {
+  color: #fff;
+  border-color: #8f4f05;
+  background: rgba(143,79,5,.88)
+}
+
+.color30 {
+  color: #fff;
+  border-color: #c42f28;
+  background: rgba(196,47,40,.88)
+}
+
+.color31 {
+  color: #fff;
+  border-color: #9e1361;
+  background: rgba(158,19,97,.88)
+}
+
+.color32 {
+  color: #fff;
+  border-color: #4b12ad;
+  background: rgba(75,18,173,.88)
+}
+
+.color33 {
+  color: #fff;
+  border-color: #000;
+  background: rgba(0,0,0,.88)
+}

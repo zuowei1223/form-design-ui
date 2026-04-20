@@ -1,0 +1,253 @@
+.fx-apl-dialog-v2 {
+  min-width: 720px;
+  transition: 0.3s;
+
+  .el-dialog__header {
+    display: none;
+    height: 0;
+  }
+
+  .el-dialog__body {
+    flex: 1;
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    color: #606266;
+    font-size: 14px;
+    word-break: break-all;
+    background-color: #EEF1F8;
+  }
+
+  .fx-object-detail {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: #EEF1F8;
+    overflow: hidden;
+
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      position: relative;
+      margin: 0 0 2px 0;
+      padding: 10px;
+      box-shadow: 0 2px 2px 0 rgb(15 36 73 / 5%);
+      background: #fff;
+
+      .header-row {
+        flex: 1;
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: center;
+        position: relative;
+      }
+
+      .info-group {
+        flex: 1;
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: center;
+        position: relative;
+
+        .head__code {
+          margin-left: 2px;
+          font-size: 16px;
+          max-width: 60%;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+
+          .sub-title {
+            position: absolute;
+            top: 23px;
+            left: 100px;
+            font-size: 12px;
+            color: #91a1b7;
+          }
+        }
+      }
+
+      .operation-group {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        align-items: center;
+        position: relative;
+
+        .fx-control-buttons {
+          .el-button {
+            margin: 0 4px;
+            font-size: 21px;
+            width: 28px;
+          }
+        }
+      }
+    }
+
+    .main {
+      flex: 1;
+      height: 0;
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      position: relative;
+      min-height: 60vh;
+      max-height: 80vh;
+      overflow: hidden;
+
+      .wrapper {
+        position: relative;
+        display: flex;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 3px;
+        margin: 20px;
+        box-sizing: border-box;
+        border: 1px solid #dee1e6;
+
+        .code-editor-wrapper {
+          flex: 1;
+          overflow: hidden;
+          display: flex;
+          flex-direction: column;
+
+          .code-editor-header {
+            display: flex;
+            width: 100%;
+            padding: 0 16px;
+            overflow: hidden;
+            flex: 0 0 30px;
+            font-size: 12px;
+            text-align: left;
+            color: #7c7f93;
+            line-height: 32px;
+            background-color: #fff;
+            box-shadow: inset 0 -1px 0 0 #dee1e6;
+            box-sizing: border-box;
+
+            .function-name {
+              flex: 1;
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+            }
+          }
+
+          .code-editor-body {
+            flex: 1;
+            position: relative;
+          }
+
+          .log-wrapper {
+            position: relative;
+            width: 100%;
+            display: flex;
+            padding: 0 16px;
+            background-color: #fff;
+          }
+        }
+
+        .component-wrapper {
+          width: 360px;
+
+          .el-tabs {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            font-size: 12px;
+
+            .el-tabs__header {
+              .el-tabs__item {
+                font-size: 12px;
+                height: 30px;
+                line-height: 30px;
+              }
+            }
+
+            .el-tabs__content {
+              flex: 1;
+
+              .el-tab-pane {
+                height: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .footer {
+      display: flex;
+      justify-content: right;
+      width: 100%;
+      background-color: #fff;
+      padding: 10px 20px 10px 24px;
+      border-top: 1px solid #dee1e6;
+    }
+  }
+
+  .fx-object-detail__iframe {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+
+  .fx-layout {
+    width: 100%;
+
+    .fx-layout__row {
+      width: 100%;
+    }
+  }
+
+  .fx-layout__row {
+    .fx-frame-layout__col {
+      position: relative;
+      box-sizing: border-box;
+      transition: width 0.1s;
+    }
+  }
+
+  .fm-body-layout-row {
+    flex: 1;
+    position: relative;
+    display: flex;
+    -webkit-flex: border-box;
+    flex-wrap: wrap;
+    flex-direction: row;
+    overflow-y: scroll;
+  }
+
+
+  .fx-frame-layout__col {
+    padding: 0 16px;
+  }
+
+  .el-tabs.el-tabs--top {
+
+    .el-tabs__header {
+      padding: 0 8px;
+      margin: 0;
+    }
+
+    .el-tabs__item {
+      padding: 0 10px;
+    }
+  }
+}
+
+.fx-apl-dialog-v2 {
+  &.fx-detail-dialog-v2-slider {
+    width: calc(100% - 450px) !important;
+    top: 0 !important;
+
+    &.is-fullscreen {
+      width: 100% !important;
+      top: 0 !important;
+    }
+  }
+}

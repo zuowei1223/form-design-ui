@@ -1,0 +1,257 @@
+@import './variables.scss';
+@import './mixin.scss';
+@import './transition.scss';
+@import './btn.scss';
+@import './form.scss';
+@import './dialog.scss';
+@import './pagination.scss';
+@import './ui/em-ui.scss';
+@import './dashboard.scss';
+@import './ppcolor.scss';
+
+:root {
+  --main-bg-color: #0f619f;
+
+  --primary-bg-color: #0c85e2;
+  --secondary-bg-color: #6c757d;
+  --success-bg-color: #69FB13;
+  --info-bg-color: #BB1BF4;
+  --warning-bg-color: #FF9A13;
+  --danger-bg-color: #FC1349;
+  --dark-bg-color: #434a51;
+  --light-bg-color: #fff;
+  --fusion-bg-color: #434a51;
+
+  --dark-color: #212529;
+  --light-color: #fff;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  height: 100%;
+  font-size: 14px;
+  font-family: "微软雅黑","Microsoft YaHei","PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,Helvetica,Arial,sans-serif;
+}
+
+body {
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-size: 87.5%;
+}
+
+/*
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, .3);
+  border-radius: 5px
+}
+
+::-webkit-scrollbar-track-piece {
+  background-color: #dfe3e8;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+  background-color: #3487e282;
+}
+
+::-webkit-scrollbar-thumb {
+  height: 10px;
+  background-color: #c4cdd5;
+  -webkit-border-radius: 0;
+  border-radius: 0;
+}
+*/
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(239, 239, 239);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb {
+  background: #dedfe1;
+  border-radius: 10px;
+  cursor: pointer;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+  cursor: pointer;
+}
+
+label {
+  font-weight: 400;
+}
+
+label.el-form-item__label {
+  font-size: 12px;
+}
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+.no-padding {
+  padding: 0 !important;
+}
+
+.padding-content {
+  padding: 4px 0;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+.fr {
+  float: right;
+}
+
+.fl {
+  float: left;
+}
+
+.pr-5 {
+  padding-right: 5px;
+}
+
+.pl-5 {
+  padding-left: 5px;
+}
+
+.block {
+  display: block;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.inlineBlock {
+  display: block;
+}
+
+.clearfix, .em2-clearfix {
+  &:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: " ";
+    clear: both;
+    height: 0;
+  }
+}
+
+//main-container全局样式
+.app-container {
+  padding: 20px;
+}
+
+.components-container {
+  margin: 30px 50px;
+  position: relative;
+}
+
+.pagination-container {
+  margin-top: 30px;
+}
+
+.text-center {
+  text-align: center
+}
+
+.link-type,
+.link-type:focus {
+  color: #337ab7;
+  cursor: pointer;
+
+  &:hover {
+    color: rgb(32, 160, 255);
+  }
+}
+
+.filter-container {
+  padding-bottom: 10px;
+
+  .filter-item {
+    display: inline-block;
+    vertical-align: middle;
+    margin-bottom: 10px;
+  }
+}
+
+//refine vue-multiselect plugin
+.multiselect {
+  line-height: 16px;
+}
+
+.multiselect--active {
+  z-index: 1000 !important;
+}
+
+// 处理input type = number的上下箭头
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none !important;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+
+.rowReverse {
+  flex-direction: row-reverse;
+}
+.divCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.divRight {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.divLeft {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.vHidden {
+  visibility: hidden;
+}

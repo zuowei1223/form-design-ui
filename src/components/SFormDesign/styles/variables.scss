@@ -1,0 +1,24 @@
+$editor-tabsborder-color: #121315;
+
+$selected-color: #f6f7ff;
+$lighter-blue: #409EFF;
+
+$primary-color: "#13c2c2";
+$layout-color : "#9867f7";
+
+$primary-hover-color: #787be8;
+
+$primary-background-color: fade($primary-color, 6%);
+$primary-hover-bg-color  : fade($primary-color, 20%);
+$layout-background-color : fade($layout-color, 12%);
+$layout-hover-bg-color   : fade($layout-color, 24%);
+
+$title-text-color: #333;
+$border-color    : #ccc;
+$aside-border-color    : #ccc;
+
+$left-right-width      : 270px;
+$header-height         : 42px;
+$operating-area-height : 36px;
+
+$form-item-content-height: 28px;
